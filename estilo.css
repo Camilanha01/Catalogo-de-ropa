@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600&family=Titillium+Web:wght@200;300;400;600;700&display=swap');
+*{
+    margin: 0;
+    padding:0;
+    font-family: 'Open Sans';
+}
+
+header h1{
+    text-align: start;
+    font-size: 28px;
+    font-weight: 600;
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+
+.card img {
+  height: 250px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); /* sombra más fuerte */
+  border: none;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); /* sombra al hacer hover */
+  transform: translateY(-4px); /* levanta un poco la card */
+}
+
+.container, .row, section, main {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.cuadro-color {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.talle-box {
+  width: 35px;
+  height: 35px;
+  background-color: #f1f1f1;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
